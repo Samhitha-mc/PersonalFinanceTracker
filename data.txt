@@ -1,0 +1,5 @@
+income,salary,25000.0
+expense,rent,7000.0
+expense,travel,3500.0
+expense,food,3000.0
+expense,others,3000.0
